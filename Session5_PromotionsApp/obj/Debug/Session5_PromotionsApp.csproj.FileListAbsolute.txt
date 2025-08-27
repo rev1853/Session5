@@ -1,0 +1,17 @@
+Z:\Mission Impossible\Session5_4\WSC2024_S5_actual\Deliverables\Session5_PromotionsApp\bin\Debug\Session5_PromotionsApp.exe.config
+Z:\Mission Impossible\Session5_4\WSC2024_S5_actual\Deliverables\Session5_PromotionsApp\bin\Debug\Session5_PromotionsApp.exe
+Z:\Mission Impossible\Session5_4\WSC2024_S5_actual\Deliverables\Session5_PromotionsApp\bin\Debug\Session5_PromotionsApp.pdb
+Z:\Mission Impossible\Session5_4\WSC2024_S5_actual\Deliverables\Session5_PromotionsApp\bin\Debug\EntityFramework.dll
+Z:\Mission Impossible\Session5_4\WSC2024_S5_actual\Deliverables\Session5_PromotionsApp\bin\Debug\EntityFramework.SqlServer.dll
+Z:\Mission Impossible\Session5_4\WSC2024_S5_actual\Deliverables\Session5_PromotionsApp\bin\Debug\EntityFramework.xml
+Z:\Mission Impossible\Session5_4\WSC2024_S5_actual\Deliverables\Session5_PromotionsApp\bin\Debug\EntityFramework.SqlServer.xml
+Z:\Mission Impossible\Session5_4\WSC2024_S5_actual\Deliverables\Session5_PromotionsApp\obj\Debug\Session5_PromotionsApp.csproj.AssemblyReference.cache
+Z:\Mission Impossible\Session5_4\WSC2024_S5_actual\Deliverables\Session5_PromotionsApp\obj\Debug\Session5_PromotionsApp.Form1.resources
+Z:\Mission Impossible\Session5_4\WSC2024_S5_actual\Deliverables\Session5_PromotionsApp\obj\Debug\Session5_PromotionsApp.Properties.Resources.resources
+Z:\Mission Impossible\Session5_4\WSC2024_S5_actual\Deliverables\Session5_PromotionsApp\obj\Debug\Session5_PromotionsApp.csproj.GenerateResource.cache
+Z:\Mission Impossible\Session5_4\WSC2024_S5_actual\Deliverables\Session5_PromotionsApp\obj\Debug\Session5_PromotionsApp.csproj.CoreCompileInputs.cache
+Z:\Mission Impossible\Session5_4\WSC2024_S5_actual\Deliverables\Session5_PromotionsApp\obj\Debug\Session5.3E5AEF26.Up2Date
+Z:\Mission Impossible\Session5_4\WSC2024_S5_actual\Deliverables\Session5_PromotionsApp\obj\Debug\Session5_PromotionsApp.exe
+Z:\Mission Impossible\Session5_4\WSC2024_S5_actual\Deliverables\Session5_PromotionsApp\obj\Debug\Session5_PromotionsApp.pdb
+Z:\Mission Impossible\Session5_4\WSC2024_S5_actual\Deliverables\Session5_PromotionsApp\obj\Debug\Session5_PromotionsApp.exe.config
+Z:\Mission Impossible\Session5_4\WSC2024_S5_actual\Deliverables\Session5_PromotionsApp\obj\Debug\Session5_PromotionsApp.Form2.resources

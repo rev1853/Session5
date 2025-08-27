@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36203.30 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Session5_LoyaltyApp", "Session5_LoyaltyApp.csproj", "{D083656E-A5DA-4A68-9342-77658BFA548B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D083656E-A5DA-4A68-9342-77658BFA548B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D083656E-A5DA-4A68-9342-77658BFA548B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D083656E-A5DA-4A68-9342-77658BFA548B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D083656E-A5DA-4A68-9342-77658BFA548B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {54805C0D-6EAD-4490-9BD2-82B73DE97BE6}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,17 @@
+Z:\Mission Impossible\Session5_4\WSC2024_S5_actual\Deliverables\Session5_LoyaltyApp\bin\Release\Session5_LoyaltyApp.exe.config
+Z:\Mission Impossible\Session5_4\WSC2024_S5_actual\Deliverables\Session5_LoyaltyApp\bin\Release\Session5_LoyaltyApp.exe
+Z:\Mission Impossible\Session5_4\WSC2024_S5_actual\Deliverables\Session5_LoyaltyApp\bin\Release\Session5_LoyaltyApp.pdb
+Z:\Mission Impossible\Session5_4\WSC2024_S5_actual\Deliverables\Session5_LoyaltyApp\bin\Release\EntityFramework.dll
+Z:\Mission Impossible\Session5_4\WSC2024_S5_actual\Deliverables\Session5_LoyaltyApp\bin\Release\EntityFramework.SqlServer.dll
+Z:\Mission Impossible\Session5_4\WSC2024_S5_actual\Deliverables\Session5_LoyaltyApp\bin\Release\EntityFramework.xml
+Z:\Mission Impossible\Session5_4\WSC2024_S5_actual\Deliverables\Session5_LoyaltyApp\bin\Release\EntityFramework.SqlServer.xml
+Z:\Mission Impossible\Session5_4\WSC2024_S5_actual\Deliverables\Session5_LoyaltyApp\obj\Release\Session5_LoyaltyApp.csproj.AssemblyReference.cache
+Z:\Mission Impossible\Session5_4\WSC2024_S5_actual\Deliverables\Session5_LoyaltyApp\obj\Release\Session5_LoyaltyApp.Form1.resources
+Z:\Mission Impossible\Session5_4\WSC2024_S5_actual\Deliverables\Session5_LoyaltyApp\obj\Release\Session5_LoyaltyApp.Form2.resources
+Z:\Mission Impossible\Session5_4\WSC2024_S5_actual\Deliverables\Session5_LoyaltyApp\obj\Release\Session5_LoyaltyApp.Properties.Resources.resources
+Z:\Mission Impossible\Session5_4\WSC2024_S5_actual\Deliverables\Session5_LoyaltyApp\obj\Release\Session5_LoyaltyApp.csproj.GenerateResource.cache
+Z:\Mission Impossible\Session5_4\WSC2024_S5_actual\Deliverables\Session5_LoyaltyApp\obj\Release\Session5_LoyaltyApp.csproj.CoreCompileInputs.cache
+Z:\Mission Impossible\Session5_4\WSC2024_S5_actual\Deliverables\Session5_LoyaltyApp\obj\Release\Session5.E61FDE25.Up2Date
+Z:\Mission Impossible\Session5_4\WSC2024_S5_actual\Deliverables\Session5_LoyaltyApp\obj\Release\Session5_LoyaltyApp.exe
+Z:\Mission Impossible\Session5_4\WSC2024_S5_actual\Deliverables\Session5_LoyaltyApp\obj\Release\Session5_LoyaltyApp.pdb
+Z:\Mission Impossible\Session5_4\WSC2024_S5_actual\Deliverables\Session5_LoyaltyApp\obj\Release\Session5_LoyaltyApp.exe.config
